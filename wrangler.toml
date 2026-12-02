@@ -1,0 +1,12 @@
+name = "mathai-studio-worker"
+main = "worker.js"
+compatibility_date = "2026-11-01"
+
+[vars]
+GEMINI_MODEL = "gemini-2.5-flash"
+REQUIRE_ACCESS_CODE = "false"
+
+# Bỏ dấu # bên dưới nếu muốn bật khóa mã truy cập theo thiết bị bằng Cloudflare KV:
+# [[kv_namespaces]]
+# binding = "ACCESS_KV"
+# id = "THAY_BANG_ID_KV_CUA_BAN"
